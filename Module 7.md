@@ -16,12 +16,32 @@ Else
  
 Program:
 
-//type your code here
+#include <stdio.h>
+
+struct eligible {
+    int age;
+    char n[50];
+};
+
+int main() {
+    struct eligible e;
+    scanf("%s", e.n);
+    scanf("%d", &e.age);
+
+    if (e.age <= 6)
+        printf("Vaccine Eligibility: No\n");
+    else
+        printf("Vaccine Eligibility: Yes\n");
+
+    printf("Name: %s\nAge: %d\n", e.n, e.age);
+
+    return 0;
+}
 
 
 Output:
 
-//paste your output here
+![444786603-749d06d2-6bac-4082-94fb-92e47f3f763b](https://github.com/user-attachments/assets/a49168b0-6057-4a32-a360-2fd7791835e7)
 
 
 Result:
